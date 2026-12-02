@@ -1,0 +1,18 @@
+{
+  "name": "typescript-complete-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Step-by-step TypeScript theory, practical examples, exercises and projects",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "start:hello": "tsx 01-getting-started/examples/hello.ts",
+    "start:banking": "tsx 18-mini-projects/banking/banking.ts",
+    "start:employees": "tsx 18-mini-projects/employee-management/employee-management.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
